@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="el">
+  <head>
+    <meta name="viewport" content="width-device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <title>Φροντηστήριο Γνώση - Επίσημη Ιστοσελίδα</title>
+  
+
+  <style> body { font-family: Arial, sans-serif; line-height: 1.6; color: #000; background-color: lightblue; margin: 0 5px; }
+    h2 { color: darkblue; }
+    p { margin-bottom: 1rem; }
+
+    ul { padding-left: 1.8rem; }
+    nav a { color: #1e3a8a;}
+    nav  a:hover { text-decoration: underline; color:#2563eb; }
+    table {  width: 100%; margin: 1.25rem 0; }
+    caption {font-size: 1.3rem; font-weight: 700; color:#1e40af; }
+    th, td { border: 1px solid #93c5fd; padding: 0.65rem; text-align: left; }
+    th { background-color: #ddd; color:#1e3a8a }
+    blockquote { font-style: italic; color: #dbeafe; border-left: 4px solid #60a5fa; padding-left: 1.25rem; }
+
+    section { background: #1e3a8a; border: 1px solid #000; margin: 1rem auto; padding: 1rem 1.5rem; width: 90%; box-sizing: border-box; }
+    header, footer { background: #1e3a8a; color: #fff; text-align: center;}
+    footer {padding: 1rem; margin-top: 20px; }
+    video { display:block; width: 50%; height: auto; border: 1px solid #ccc; margin: 0 auto; padding: 4px; }
+
+#about img {
+    float: right;
+    width: 260px;
+    margin: 0 0 1rem 1rem;
+    border: 1px solid #ccc;
+    padding: .25rem;
+    }
+    .clearfix::after {
+    content:"";
+    display:block;
+    clear:both;
+    }
+
+  .hero {
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 1rem;
+    }
+  
+ .hero h2{color: blue;}
+    
+    .cta {
+    display: inline-block;
+    background: #1e40af;
+    color: blue;
+    padding: .5rem 1rem;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 0.5rem;
+    transition: background 0.3s ease;
+    }
+    
+    .cta:hover {
+    background: #2563eb;
+    }
+
+
+    #services {
+    position: relative;
+    }
+    
+    .badge {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    background: #dbeafe;
+    color: #fff;
+    padding: 0.35rem 0.7rem;
+    font-size: 0.85rem;
+    border-radius: 6px;
+    }
+    
+    .back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #000;
+    color: #fff;
+    padding: 0.6rem 1rem;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    opacity: 0.85;
+    transition: background 0.3s ease, opacity 0.3s ease;
+    }
+    .back-to-top:hover {
+    opacity: 1;
+    background: #2563eb;
+    }
+
+    header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+    }
+
+    body {
+        padding-top: 135px; 
+    }
+    section {
+        scroll-margin-top: 160px; 
+        background: #000;
+        color: #fff;
+    }
+    
+    header {
+        transition: transform .8s ease;
+        
+    }
+
+    .header--hidden {
+        transform: translateY(-100%);
+    }
+iframe {
+    width: 100%;
+    max-height: 100%;
+    height: auto;
+    border: 1px solid #2563eb;
+    background: #000;
+}
+.cards {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+
+</style>
+
+</head>
+
+
+  <body>
+    <header id="top">
+      <h1>Γνώση</h1>
+      <nav>
+        <a href="#about">Σχετικά</a> |
+        <a href="#lessons">Μαθήματα</a> |
+        <a href="#targer">Στόχος</a> |
+        <a href="#sections">Τμήματα</a> |
+        <a href="#pricing">Τιμές</a> |
+        <a href="#contact">Επικοινωνία</a> 
+      </nav>
+    </header>
+
+    <div class="hero">
+    <h2>Καλωσήρθατε στo Φροντιστήριο Γνώση</h2>
+    <p>Εκεί που από πρώτα μαθήματα καταλαβαίνεις την εξέλιξη.</p>
+    <a href="contact.html" class="cta">Επικοινωνήστε μαζί μας</a>
+  </div>
+
+    <section id="about" class="clearfix">
+    <h2>Σχετικά με εμάς</h2>
+    <img src="image/image.jpg" alt="Τυχαία εικόνα">
+    <p>Το φροντιστήριο «Γνώση» προσφέρει ποιοτική εκπαίδευση σε μαθητές όλων των ηλικιών,
+       με στόχο την επιτυχία στις σχολικές και πανελλαδικές εξετάσεις. 
+       Διαθέτει έμπειρους καθηγητές που συνδυάζουν θεωρητική γνώση με πρακτική καθοδήγηση,
+       δημιουργώντας ένα φιλικό και υποστηρικτικό περιβάλλον μάθησης.
+       Στη «Γνώση» δίνεται έμφαση στην κατανόηση των βασικών εννοιών,
+       στην ανάπτυξη δεξιοτήτων και στην ενίσχυση της αυτοπεποίθησης των μαθητών. 
+       Παρέχονται εξατομικευμένα προγράμματα σπουδών και σύγχρονα εκπαιδευτικά υλικά για κάθε μαθητή.
+       Το φροντιστήριο φιλοδοξεί να κάνει τη μάθηση όχι μόνο αποτελεσματική, αλλά και ενδιαφέρουσα.</p>
+    </section>
+    
+    <section id="lessons">
+    <span class="badge">ΝΕΟ</span>
+    <h2>Μαθήματα</h2>
+    <ul>
+      <li>Έκθεση</li>
+      <li>Μαθηματικά</li>
+      <li>Οικονομική Θεωρία</li>
+      <li>Πληροφορική</li>
+      <li>Ιστορία</li>
+      <li>Λατινικά</li>
+      <li>Αρχαία</li>
+      <li>Φυσική</li>
+      <li>Χημεία</li>
+      <li>Βιολογία</li>
+    </ul>
+    </section>
+
+    <section id="targer">
+    <h2>Στόχος</h2>
+    <p>Στόχος μας είναι η ουσιαστική κατανόηση της γνώσης και όχι η στείρα απομνημόνευση.
+Επιδιώκουμε την ακαδημαϊκή πρόοδο μέσα από εξατομικευμένη καθοδήγηση.
+Καλλιεργούμε την αυτοπεποίθηση και την αγάπη για τη μάθηση σε κάθε μαθητή.</p>
+    <blockquote>Είναι γνωστό πως, <q>Η γνώση είναι φως που κανείς  δεν μπορεί να σου το πάρει.</q></blockquote>
+</section>
+
+    <h2 id="sections">Τμήματα</h2>
+    <p>Ο διαχωρισμός των τμημάτων στο φροντιστήριο γίνεται με βάση τις κατευθύνσεις και τα μαθήματα,
+       ώστε να καλύπτονται οι ανάγκες όλων των μαθητών με οργανωμένο τρόπο. Κάθε τμήμα συγκροτείται ανάλογα με το γνωστικό αντικείμενο,
+       επιτρέποντας στο προσωπικό να προσαρμόσει τη διδασκαλία στις απαιτήσεις της συγκεκριμένης κατεύθυνσης. Έτσι διασφαλίζεται η σωστή 
+       υποστήριξη για κάθε μάθημα και ενισχύεται η αλληλεπίδραση μεταξύ μαθητών και καθηγητών. Η κατανομή αυτή επιτρέπει ισορροπημένη συμμετοχή
+       και αποτελεσματική εκμάθηση, δημιουργώντας ένα οργανωμένο και παραγωγικό μαθησιακό περιβάλλον.</p>
+
+<section id="pricing">
+    <h2>Τιμές</h2>
+    <table border="1">
+      <caption>Επιλογές Μαθημάτων και οι Ανάλογες Τιμές</caption>
+      <thead>
+        <tr><th>Μαθήματα</th><th>Τιμή</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1 Μάθημα</td><td>€60 /μήνα</td></tr>
+        <tr><td>2 Μαθήματα</td><td>€120 / μήνα</td></tr>
+        <tr><td>3 Μαθήματα</td><td>€190 / μήνα</td></tr>
+        <tr><td>4-6 Μαθήματα</td><td>€220 / μήνα</td></tr>
+        <tr><td>7-10 Μαθήματα</td><td>€300 / μήνα</td></tr>
+      </tbody>
+    </table>
+</section>
+
+
+    <h2 id="contact">Επικοινωνία</h2>
+    <address>
+      Email: <a href=":info@example.com">info@example.com</a><br>
+      Τηλέφωνο: +30 210 0000000<br>
+      Έδρα: Αθήνα, Ελλάδα
+    </address>
+
+    <footer>
+      <small>&copy; Φροντιστήριο Γνώση — Όλα τα δικαιώματα διατηρούνται.</small>
+    </footer>
+
+    <script>
+ 
+  console.log("JS ενεργή.");
+
+ let lastY = window.scrollY; 
+
+  const header = document.querySelector('header');
+
+ 
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY; 
+    const goingDown = y > lastY;
+
+    if (y > 100 && goingDown) { 
+      header.classList.add('header--hidden');   
+    } else { 
+      header.classList.remove('header--hidden'); 
+    }
+    lastY = y; 
+  });
+</script>
+</body>
+
+  
+</html>
+
+  </body>
+</html>
